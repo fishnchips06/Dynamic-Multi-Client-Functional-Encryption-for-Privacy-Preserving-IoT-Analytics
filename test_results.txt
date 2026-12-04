@@ -1,0 +1,19 @@
+test_bad_length (test_ingress.TestIngress.test_bad_length) ... ok
+test_cross_cluster (test_ingress.TestIngress.test_cross_cluster) ... ok
+test_failed_signature_not_consumed (test_ingress.TestIngress.test_failed_signature_not_consumed) ... ok
+test_future (test_ingress.TestIngress.test_future) ... ok
+test_impersonation (test_ingress.TestIngress.test_impersonation) ... ok
+test_remaining_member (test_ingress.TestIngress.test_remaining_member) ... ok
+test_replay (test_ingress.TestIngress.test_replay) ... ok
+test_revoked (test_ingress.TestIngress.test_revoked) ... ok
+test_rollback (test_ingress.TestIngress.test_rollback) ... ok
+test_stale (test_ingress.TestIngress.test_stale) ... ok
+test_tamper (test_ingress.TestIngress.test_tamper) ... ok
+test_unknown (test_ingress.TestIngress.test_unknown) ... ok
+test_valid (test_ingress.TestIngress.test_valid) ... ok
+test_wrong_slot (test_ingress.TestIngress.test_wrong_slot) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.029s
+
+OK
